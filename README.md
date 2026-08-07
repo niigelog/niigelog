@@ -1,6 +1,6 @@
 <br/>
 
-# Hi there 👋, I'm Niigel(二哥)!
+# Hi there 👋, I'm Niigel!
 
 ## 🚀 About Me
 
