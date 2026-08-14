@@ -4,11 +4,12 @@
 
 ## 🚀 About Me
 
-🧑‍💻 Solo Developer  
-💻 Next.js Artist  
+🧑‍💻 Solopreneur & Digital Nomad
 🤖 AI Enthusiast
 
-I'm building everyday tools for solo developers and sharing Next.js knowledge. 
+I build products on my own, using AI to help me code.
+I keep trying different ideas to see what people will actually pay for.
+Hopefully, I can build a little more freedom for myself along the way.
 
 ## 🛠 Skills
 - **Front-End:** `React`, `Vue`, `Plasmo` and `Next.js`
