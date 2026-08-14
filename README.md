@@ -15,7 +15,6 @@ I keep trying different ideas to see what people will actually pay for.
 Hopefully, I can build a little more freedom for myself along the way.
 
 ## 🛠 Skills
-- **Front-End:** `React`, `Vue`, `Plasmo` and `Next.js`
-- **Back-End:** `Node.js`, `Koa`, `Express` and `Midway.js`
+- **AI Engginering:** `AI-assisted Coding` · `Product Development` · `Prompt Design` · `Rapid Prototyping`
 
 I'm open to technical consultations regarding Next.js. Feel free to contact me!
