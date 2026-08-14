@@ -15,6 +15,6 @@ I keep trying different ideas to see what people will actually pay for.
 Hopefully, I can build a little more freedom for myself along the way.
 
 ## 🛠 Skills
-- **AI Engginering:** `AI-assisted Coding` · `Product Development` · `Prompt Design` · `Rapid Prototyping`
+- **AI Engineering:** `AI-assisted Coding` · `Product Development` · `Prompt Design` · `Rapid Prototyping`
 
 I'm open to technical consultations regarding Next.js. Feel free to contact me!
